@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T19:28:12-06:00",
+  "generated_at": "2026-11-30T21:24:31-06:00",
   "market_status": "closed",
-  "briefing": "**WHAT'S HAPPENING TODAY**\n\nTech stocks are rallying hard (Nasdaq +1.45%) with big names like Anthropic and Alphabet crushing it, so momentum is definitely your friend right now. Your portfolio is packed with winners, but you've got dry powder ($100) to deploy while the market's hot.\n\n**BEST BUY TODAY ($100 budget)**\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration company)\n- Why it could make money: Earnings up 133% means they're printing cash. Institutions are aggressively buying (+26.2%), which means smart money sees something. This is a small company ($300M market cap) with huge profit acceleration\u2014classic growth story.\n- Score breakdown: Quality is elite (96/100), analysts are turning bullish (score rising), and the EPS growth is absolutely bonkers.\n- How much: $95 (buy 0.5 shares)\n- One risk: Energy stocks are cyclical\u2014if oil prices crash, this gets crushed hard. Also it's illiquid (small), so getting out fast could be tough.\n\n**HIDDEN GEM PICK (high risk, could 2-5x)**\n\n**WTI** \u2014 W&T Offshore Inc (independent oil producer)\n- Why it could 2-5x: Up 120% in 52 weeks, micro-cap ($600M), EPS jumped 90%. If energy stays hot and they execute, this tiny player could rip. Risky but classic growth investor bait.\n- Score: 66/100\n- How much: $5 (1 share to test it)\n\n**ONE THING TO WATCH**\n\n**Jensen Huang (Nvidia founder) testifies before Congress Thursday** on a Chinese espionage scandal\u2014expect volatility in semiconductor stocks. Your big holdings like **AMD**, **TSM**, and **KLAC** could swing wild on headlines, so watch for a dip-buy opportunity if fear sells them off.",
+  "briefing": "WHAT'S HAPPENING TODAY\nMarket's finally catching a breather after AI stocks got hammered in November \u2014 energy and hospitality leading, semiconductors struggling. Your portfolio's heavy in tech winners, so this shift could mean some consolidation, but your 12%+ average gains give you cushion to deploy fresh cash.\n\nBEST BUY TODAY ($100 budget)\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% YoY \u2014 they're printing cash as energy prices stay elevated. Tiny company ($300M market cap) with big institutional money piling in (+26.2%). Think of it like finding oil before everyone else knows about it.\n- Score breakdown: Quality 96/100 (rock-solid fundamentals), institutions voting with their wallets, analyst sentiment rising\n- How much: $100 (buy ~0.5 shares at $190)\n- One risk: Energy is cyclical \u2014 if oil prices crash, so does this stock. Also it's small, so it swings wild.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n**WTI** \u2014 W&T Offshore Inc (offshore oil production)\n- Why it could 2-5x: Up 120% in 52 weeks already, but still only $600M market cap. EPS crushing it (+90%). Energy sector tailwinds + small size = explosive potential if drilling ramp-up continues.\n- Score: 66/100\n- How much: $50 max (buy ~12 shares at $4.07)\n\nONE THING TO WATCH\nHDFC Bank's CFO just changed December 1st \u2014 watch earnings calls this month for guidance shifts. India's banking plays are your exposure to growth outside U.S. tech; leadership changes can signal strategic pivots.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75259.11,
@@ -950,8 +950,8 @@
       },
       {
         "label": "VIX",
-        "value": "23.00",
-        "change": "-0.81",
+        "value": "21.95",
+        "change": "-1.86",
         "direction": "down"
       }
     ],
