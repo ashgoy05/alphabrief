@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T04:25:30-06:00",
+  "generated_at": "2026-12-02T05:29:13-06:00",
   "market_status": "pre-open",
-  "briefing": "**WHAT'S HAPPENING TODAY**\n\nAI and semiconductors are on fire \u2014 Nvidia up 2.7%, the whole chip sector surging 4.7% \u2014 which is perfect timing since your portfolio is already loaded with these winners. The bigger story is Warren Buffett's death, which could shake confidence in value investing and push more money into growth stocks like the ones you own.\n\n**BEST BUY TODAY ($100 budget)**\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% with crude prices climbing (Brent just hit $94.79 on Iran tensions). Energy is having a real moment, and this tiny company is printing cash.\n- Score breakdown: Quality 96/100 (the business is solid), institutions buying hard (+26.2%), analysts getting more bullish\n- How much: $100 (buys ~0.5 shares, but that's okay \u2014 you're getting into something with real upside)\n- One risk: Small cap ($300M market cap) means it swings wildly. If oil drops, you could lose 20-30% fast.\n\n**HIDDEN GEM PICK (high risk, could 2-5x)**\n\n**WTI** \u2014 W&T Offshore (deepwater oil production in the Gulf)\n- Why it could 2-5x: Up 120% in 52 weeks already, but with crude heading higher and Iran tensions spiking, offshore drillers could run. EPS up 90%, trading cheap relative to peers.\n- Score: 66/100\n- How much: Skip this week \u2014 wait for a dip. Hold your $100 for better entry.\n\n**ONE THING TO WATCH**\n\nIran's mine claims near the Strait of Hormuz are escalating \u2014 if shipping gets disrupted, oil could spike another 10-15%, which would rocket your energy holdings and **PNRG** higher. Watch the news daily this week.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nChip stocks and AI are on fire today \u2014 the Semiconductor Index jumped 4.7% because manufacturing is strong and Treasury yields climbed above 5%, which makes growth stocks more attractive. This is perfect timing for your portfolio since you're heavily loaded in tech and semiconductors, so your holdings should follow the market higher.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil and gas exploration and production)\n- Why it could make money: EPS (earnings per share) jumped 133% \u2014 that's insane growth. With oil prices spiking from Middle East tanker strikes, energy is hot right now and this tiny company has huge upside if crude stays elevated.\n- Score breakdown: Quality 96/100 (rock solid fundamentals), institutions buying in hard (+26.2%), analyst scores rising (people are noticing it)\n- How much: $100 (buy ~0.5 shares at $190)\n- One risk: Tiny market cap ($300M) means it's volatile and illiquid \u2014 if you need to sell fast, you might take a loss. Also oil prices could crash tomorrow.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore (small independent oil producer)\n- Why it could 2-5x: Up 120% already in 52 weeks and still cheap. EPS +90%, tanker strikes = higher oil prices = higher profits. Tiny $600M cap with real earnings means huge leverage.\n- Score: 66/100\n- How much: $50-75 (buy 12-18 shares at $4.07)\n\nONE THING TO WATCH\n\n**NVIDIA's Senate hearing** on China chip restrictions could get messy \u2014 if they can't sell to China, revenue takes a hit, but if they're cleared, the stock rips. Watch tomorrow's headlines.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75741.2,
@@ -947,23 +947,23 @@
       {
         "label": "10-yr Treasury",
         "value": "5.07%",
-        "change": "+0.11",
+        "change": "+13",
         "direction": "up"
       },
       {
         "label": "WTI Crude",
-        "value": "$86.24",
-        "change": "-1.58",
-        "direction": "down"
+        "value": "$86.41",
+        "change": "+4.87",
+        "direction": "up"
       },
       {
         "label": "VIX",
         "value": "19.26",
-        "change": "-2.70",
+        "change": "-12.30",
         "direction": "down"
       }
     ],
-    "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
+    "note": "Rates or oil ticking up \u2014 a small headwind for the long-duration growth names. Nothing alarming, just less of a tailwind than yesterday."
   },
   "track_record": {
     "calls_made": 354,
