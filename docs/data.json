@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T17:18:28-06:00",
+  "generated_at": "2026-12-08T17:52:13-06:00",
   "market_status": "closed",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nTech stocks are bouncing back (Microsoft up 4%) while chip stocks are getting hammered \u2014 this matters because your portfolio is heavy in semiconductors (AMD, KLAC, LRCX) and they're all down big. Tomorrow's Fed rate decision could swing things either way, so the market's holding its breath.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% and institutions are loading up (+26.2% buying). Analysts are getting more bullish. This is the kind of \"real earnings growth\" that actually drives stock prices up.\n- Score breakdown: Quality is elite at 96/100. Growth is strong. Institutions buying = smart money confidence.\n- How much: $100 gets you ~0.5 shares at $190/share\n- One risk: Energy is cyclical \u2014 if oil prices crash, this tanks fast. It's volatile but that's the growth trade-off.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore (oil & gas production in the Gulf of Mexico)\n- Why it could 2-5x: Up 120% already in 52 weeks and EPS jumped 90%. It's tiny ($0.6B market cap) so less analyst coverage = less efficient pricing. If oil stays strong, this could run. \n- Score: 66/100\n- How much: $25-30 to test it\n\nONE THING TO WATCH\n\n**Fed rate decision Wednesday.** If they cut rates or hint at cuts, growth stocks and your beaten-down chip holdings (MU, LRCX, TER) could rocket. If they sound hawkish, tech takes another hit.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nThe market bounced back today with tech leading the charge \u2014 especially AI chips and cloud companies \u2014 while the Fed's about to hike rates tomorrow, which could squeeze growth stocks but shouldn't kill solid earners. Your portfolio is already up huge on chip plays like **AMD** and **KLAC**, so you're in the right sector, but you need to stay selective with $100 left.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas energy producer)\n- Why it could make money: Earnings up 133% and institutions are piling in (+26.2%). Small cap still flying under the radar while energy rallies.\n- Score breakdown: Quality 96/100 (rock solid fundamentals), Analyst scores rising, Institutions buying heavily.\n- How much: $100 (you can grab ~half a share and add later)\n- One risk: Energy is cyclical \u2014 if oil prices crash, so does this stock. Fed rate hike could also spook commodity plays short-term.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (independent oil & gas explorer)\n- Why it could 2-5x: Up 120% already in 52 weeks, tiny $0.6B market cap, EPS up 90%, and way more room to run if energy stays hot.\n- Score: 66/100\n- How much: $20-30 (you're tapped out, but flag this for next week)\n\nONE THING TO WATCH\n\nFederal Reserve announces its rate decision Wednesday \u2014 expect a 25-basis-point hike (basically 0.25% higher borrowing costs). Watch how tech reacts after: if **NVDA** and chip stocks hold up, your dip-buy watch list could bounce hard.",
   "portfolio": {
     "goal": 1000000.0,
-    "total_value": 75032.36,
-    "trading_value": 11032.36,
+    "total_value": 75032.56,
+    "trading_value": 11032.56,
     "external_total": 64000.0,
     "cash": 0,
-    "invested": 11032.36,
+    "invested": 11032.56,
     "cost_basis": 13188.83,
-    "total_gain": -2156.47,
+    "total_gain": -2156.27,
     "total_gain_pct": -16.35,
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -158,7 +158,7 @@
         "ticker": "MU",
         "name": "MICRON TECHNOLOGY INC",
         "signal": "Cut",
-        "price": 665.05,
+        "price": 665.15,
         "gain_pct": -37.0,
         "reason": "Down 37% past your entry \u2014 below your stop. Thesis isn't working; freeing the cash beats hoping."
       },
@@ -558,10 +558,10 @@
       "name": "MICRON TECHNOLOGY INC",
       "shares": 2.0,
       "entry": 1055.01,
-      "price": 665.05,
-      "value": 1330.1,
+      "price": 665.15,
+      "value": 1330.3,
       "change_pct": 0,
-      "gain_pct": -36.96,
+      "gain_pct": -36.95,
       "sector": null,
       "flag": "dip-buy"
     },
@@ -931,20 +931,20 @@
       {
         "label": "10-yr Treasury",
         "value": "5.03%",
-        "change": "+0.02",
+        "change": "+0.03",
         "direction": "up"
       },
       {
         "label": "WTI Crude",
-        "value": "$81.23",
-        "change": "-1.84",
-        "direction": "down"
+        "value": "$82.30",
+        "change": "+0.87",
+        "direction": "up"
       },
       {
         "label": "VIX",
-        "value": "23.52",
-        "change": "+1.85",
-        "direction": "up"
+        "value": "21.83",
+        "change": "-6.15%",
+        "direction": "down"
       }
     ],
     "note": "Rates or oil ticking up \u2014 a small headwind for the long-duration growth names. Nothing alarming, just less of a tailwind than yesterday."
