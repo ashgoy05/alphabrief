@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T19:35:19-06:00",
+  "generated_at": "2026-12-07T20:43:28-06:00",
   "market_status": "closed",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nTech stocks are getting hammered\u2014Nasdaq down 1.49%, with AI stocks especially taking hits as people worry valuations got too crazy. Your portfolio is mostly tech/semiconductor heavy, so today's pain might create tomorrow's buying opportunity if you're brave.\n\nBEST BUY TODAY ($100 budget)\n\n**TDC** \u2014 Teradata Corporation (makes data management software that companies use to handle massive amounts of information)\n- Why it could make money: Institutions are loading up (+35.9%), analyst scores rising, and it's got bulletproof stability (99/100 growth stability). Data infrastructure is becoming essential as AI scales\u2014companies need this stuff.\n- Score breakdown: Quality 96/100, growth stability 99/100, smart money flooding in. This isn't flashy but it's rock solid.\n- How much: $100 gets you 3 shares at $32.99\n- One risk: Boring stock, moves slow. If market stays in panic mode, it won't pop like a moonshot.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (oil & gas production company)\n- Why it could 2-5x: Up 120% in 52 weeks already, EPS crushed +90%, and it's tiny ($0.6B market cap). Energy could rip if geopolitics flares up or if the Fed cuts rates hard. Institutions know this plays cheap relative to earnings.\n- Score: 66/100\n- How much: $100 gets you ~25 shares at $4.07\n\nONE THING TO WATCH\n\nFederal Reserve decision hits Wednesday\u2014if they signal rate cuts or pause hikes, tech and growth stocks could bounce hard. Oil also moves on Fed signals, so watch for reversal plays.",
+  "briefing": "WHAT'S HAPPENING TODAY\nTech got hammered today (Nasdaq down 1.49%) with semis and chip stocks leading the bloodbath \u2014 NVIDIA down another 16%, Tesla down 10% after merger drama. This is actually *good* for a risk taker like you because quality companies are on sale and big money is quietly buying the dip.\n\nBEST BUY TODAY ($100 budget)\n**TDC** \u2014 Teradata Corporation (makes data management software that helps companies organize massive amounts of information)\n- Why it could make money: This isn't a flashy growth story, but that's the point \u2014 it's the unglamorous boring stuff that always wins. While everyone's panicking about AI chips, TDC is growing steadily with 99/100 growth stability. Rock solid.\n- Score breakdown: 73/100. Quality rating of 96/100 (best in class), institutions loading up (+35.9%), and analyst scores rising. This is smart money buying quality on panic.\n- How much: **$100 all-in** (3 shares at $32.99)\n- One risk: It's not sexy, so it won't get media hype that could pump the stock fast. You're betting on slow, steady wins here.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n**PNRG** \u2014 PrimeEnergy Resources (energy exploration company)\n- Why it could 2-5x: Tiny $300M market cap with 133% EPS growth. Institutions buying hard (+26.2%). Energy is cyclical and when it runs, these small players *fly*. At $190, it's already moved, but momentum is there.\n- Score: 75/100 (highest on the list)\n- How much: **Wait** \u2014 you're out of budget this week. Grab it next week if it holds strength.\n\nONE THING TO WATCH\nNVIDIA's delayed quarterly report filing \u2014 they've dropped 16% in 4 days and could crash further OR bounce hard if the report is decent. Semis are oversold and that could trigger a reversal rally.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75043.58,
@@ -930,24 +930,24 @@
     "items": [
       {
         "label": "10-yr Treasury",
-        "value": "5.02%",
-        "change": "-0.06",
+        "value": "5.01%",
+        "change": "-0.07",
         "direction": "down"
       },
       {
         "label": "WTI Crude",
-        "value": "$82.86",
-        "change": "-1.23",
-        "direction": "down"
+        "value": "$84.49",
+        "change": "+1.29",
+        "direction": "up"
       },
       {
         "label": "VIX",
-        "value": "24.52",
-        "change": "+2.85",
+        "value": "23.25",
+        "change": "+1.58",
         "direction": "up"
       }
     ],
-    "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
+    "note": "Rates or oil ticking up \u2014 a small headwind for the long-duration growth names. Nothing alarming, just less of a tailwind than yesterday."
   },
   "track_record": {
     "calls_made": 363,
