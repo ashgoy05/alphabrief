@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:39:09-06:00",
+  "generated_at": "2026-12-09T21:51:03-06:00",
   "market_status": "closed",
-  "briefing": "# PORTFOLIO BRIEF \u2014 Dec 10, 2026\n\n**WHAT'S HAPPENING TODAY**\nTech and semiconductors are rallying today (Nasdaq up 0.6%, chip stocks +3%), but mega-cap names like Tesla and Nvidia are getting hammered\u2014this is a rotation away from expensive giants into smaller, faster-growing companies (perfect for you). Your holdings in **AMD**, **KLAC**, and **MPWR** should benefit from this chip sector strength, but watch for broader volatility as the market digests the Fed's recent rate hike.\n\n**BEST BUY TODAY ($100 budget)**\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas energy company)\n- **Why it could make money:** EPS jumped 133% year-over-year\u2014this company's printing cash. Energy is hot again, and institutional money (the smart players) are loading up with +26.2% buying.\n- **Score breakdown:** Quality is elite (96/100), analysts are turning bullish, and institutions voting with their wallets always matters.\n- **How much:** $100 (buys ~0.5 shares at $190)\n- **One risk:** Tiny $0.3B market cap = volatile; energy sector swings on oil prices and geopolitics.\n\n**HIDDEN GEM PICK** \n\n**AMN** \u2014 AMN Healthcare Services (staffing for hospitals/medical facilities)\n- **Why it could 2-5x:** EPS up 95%, quality score near-perfect (99/100), and it's still only $1.2B market cap\u2014room to run if healthcare staffing demand stays hot.\n- **Score:** 69/100\n- **How much:** Skip this week (you're maxed at $100); note it for next week.\n\n**ONE THING TO WATCH**\nAdobe Q4 earnings drop today and could signal tech spending health heading into 2027\u2014if they disappoint, growth stocks could sell off. CPI data also coming today; hotter inflation could mean more Fed pain for growth plays.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nThe Fed just raised interest rates again (making borrowing more expensive), but the market barely flinched \u2014 tech stocks actually popped, especially semiconductors. For your portfolio, this is good news because your chip holdings (AMD, KLAC, PSX) can handle higher rates and you're positioned in the right sector.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas energy company)\n- Why it could make money: Earnings jumped 133% \u2014 this company is printing cash right now. With rates higher, energy becomes more attractive as an inflation hedge. Small cap means big upside potential.\n- Score breakdown: Quality is elite (96/100), big institutions are loading up (+26.2%), and analysts are getting more bullish\n- How much: $100 (you can grab ~0.5 shares)\n- One risk: Energy is cyclical \u2014 if oil prices crash, this tanks fast. It's a bet on oil staying strong.\n\nHIDDEN GEM PICK\n\n**WTI** \u2014 W&T Offshore (oil & gas exploration)\n- Why it could 2-5x: Up 120% in a year already, but still tiny ($0.6B market cap). EPS up 90%, and if oil rallies further, this flies. High leverage to energy prices = massive upside.\n- Score: 66/100\n- How much: $50 (buy ~12 shares at $4.07)\n\nONE THING TO WATCH\n\nThe Fed just signaled two more rate hikes coming next year \u2014 watch if that spooks the market next week. If it does, your dip-buy list (MU, LRCX, TER all down 30%+) could get even cheaper before they bounce back hard.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75376.32,
@@ -946,20 +946,20 @@
     "items": [
       {
         "label": "10-yr Treasury",
-        "value": "4.95%",
-        "change": "-0.06",
+        "value": "4.97%",
+        "change": "-0.04",
         "direction": "down"
       },
       {
         "label": "WTI Crude",
-        "value": "$81.73",
-        "change": "-0.68",
+        "value": "$81.74",
+        "change": "-0.27",
         "direction": "down"
       },
       {
         "label": "VIX",
         "value": "20.73",
-        "change": "-5.04",
+        "change": "-1.98",
         "direction": "down"
       }
     ],
