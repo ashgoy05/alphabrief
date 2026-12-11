@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T23:33:07-06:00",
+  "generated_at": "2026-12-11T00:18:08-06:00",
   "market_status": "pre-open",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nThe market got hammered yesterday\u2014biggest drop in months\u2014because the Fed is staying aggressive on interest rates and investors are spooked about AI data center costs. Your portfolio's tech holdings are taking heat, but this chaos creates buying opportunities for growth stocks that actually make money.\n\nBEST BUY TODAY ($100 budget)\n\n**TDC** \u2014 Teradata Corporation (makes database software that helps companies store and analyze massive amounts of data)\n\n- Why it could make money: AI boom = companies need better data tools. Teradata's growth is locked in and stable (99/100 stability score), meaning less volatile than pure-play AI stocks. Institutions are loading up (+35.9%), which means smart money sees value here.\n- Score breakdown: Growth stability 99/100 (rock solid), Quality 96/100 (financially healthy), rising analyst scores (pros are getting bullish)\n- How much: $100 \u2014 buys ~3 shares\n- One risk: If recession hits hard, companies cut IT spending. Tech sector weakness could drag it down short-term.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**PNRG** \u2014 PrimeEnergy Resources (energy exploration and production\u2014oil/gas plays)\n\n- Why it could 2-5x: Earnings up 133% YoY is insane. Institutions buying heavily (+26.2%). Tiny market cap ($300M) means less liquidity but massive upside if energy stays hot. Currently priced like people forgot about it.\n- Score: 75/100\n- How much: $0 this week (save ammo)\u2014watch for next week's $100 budget\n\nONE THING TO WATCH\n\nNscale pausing that massive AI data center project signals investors are getting real about whether AI infrastructure spending is sustainable. Watch Monday's tech earnings calls\u2014if companies start walking back AI capex (capital expenditure = big spending plans), that could crush semiconductor stocks further or create a bottom to buy.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nThe Fed just signaled more rate hikes are coming to fight inflation, which spooked the whole market \u2014 stocks dropped 3% across the board. This is brutal timing for growth stocks like the ones you own, but it also means quality companies with real earnings are becoming bargains.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% while the stock is still cheap; institutions are quietly buying in (+26.2%), which means smart money sees value here\n- Score breakdown: 96/100 quality (rock-solid fundamentals), 75/100 overall, analysts turning bullish\n- How much: Buy $100 worth (~0.5 shares at $190)\n- One risk: Energy stocks can swing hard on oil prices and geopolitical events; this is a micro-cap so liquidity is thinner\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore (offshore oil production)\n- Why it could 2-5x: Up 120% in 52 weeks, earnings up 90%, priced at only $4 \u2014 room to run if oil stays elevated\n- Score: 66/100\n- How much: $50-70 (risky but outsized upside potential)\n\nONE THING TO WATCH\n\nFed Chair speaks Monday about inflation trajectory \u2014 if it's hawkish, tech gets hit harder; if softer, growth rebounds fast. Watch how semis react; Nvidia down 5% today is your canary in the coal mine for where this week goes.",
   "portfolio": {
     "goal": 1000000.0,
-    "total_value": 74887.31,
-    "trading_value": 10887.31,
+    "total_value": 74870.68,
+    "trading_value": 10870.68,
     "external_total": 64000.0,
     "cash": 0,
-    "invested": 10887.31,
+    "invested": 10870.68,
     "cost_basis": 13188.83,
-    "total_gain": -2301.52,
-    "total_gain_pct": -17.45,
+    "total_gain": -2318.15,
+    "total_gain_pct": -17.58,
     "day_change": 0.0,
     "day_change_pct": 0.0,
     "concentration_warnings": []
@@ -406,10 +406,10 @@
       "name": "FSPTX",
       "shares": 1.978,
       "entry": 43.09,
-      "price": 48.74,
-      "value": 96.41,
+      "price": 47.01,
+      "value": 92.99,
       "change_pct": 0,
-      "gain_pct": 13.11,
+      "gain_pct": 9.1,
       "sector": null,
       "flag": null
     },
@@ -514,10 +514,10 @@
       "name": "FZROX",
       "shares": 3.445,
       "entry": 23.46,
-      "price": 25.43,
-      "value": 87.61,
+      "price": 24.69,
+      "value": 85.06,
       "change_pct": 0,
-      "gain_pct": 8.4,
+      "gain_pct": 5.24,
       "sector": null,
       "flag": null
     },
@@ -622,10 +622,10 @@
       "name": "FXAIX",
       "shares": 1.268,
       "entry": 255.87,
-      "price": 252.72,
-      "value": 320.45,
+      "price": 245.36,
+      "value": 311.12,
       "change_pct": 0,
-      "gain_pct": -1.23,
+      "gain_pct": -4.11,
       "sector": null,
       "flag": null
     },
@@ -670,10 +670,10 @@
       "name": "FBMPX",
       "shares": 0.645,
       "entry": 139.89,
-      "price": 140.91,
-      "value": 90.89,
+      "price": 138.85,
+      "value": 89.56,
       "change_pct": 0,
-      "gain_pct": 0.73,
+      "gain_pct": -0.74,
       "sector": null,
       "flag": null
     },
@@ -952,21 +952,21 @@
       },
       {
         "label": "WTI Crude",
-        "value": "$81.93",
-        "change": "-0.10",
+        "value": "$79.31",
+        "change": "-2.89",
         "direction": "down"
       },
       {
         "label": "VIX",
-        "value": "20.73",
-        "change": "-1.06",
-        "direction": "down"
+        "value": "26.23",
+        "change": "+5.50",
+        "direction": "up"
       }
     ],
     "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
   },
   "track_record": {
-    "calls_made": 372,
+    "calls_made": 375,
     "evaluated": 360,
     "worked": 0,
     "hit_rate": 0.0,
