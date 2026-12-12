@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:29:06-06:00",
+  "generated_at": "2026-12-12T00:16:31-06:00",
   "market_status": "closed",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nThe market got hammered today (S&P 500 down 2.9%) because the Fed is signaling more rate hikes in 2027 and inflation isn't cooling fast enough \u2014 this is a bloodbath for expensive tech stocks. For your portfolio, this is actually opportunity: your winners (**AMD**, **SU**, **KLAC**) are holding well, and quality growth stocks are on sale today.\n\nBEST BUY TODAY ($100 budget)\n\n**TDC** \u2014 Teradata Corporation (database software for big data)\n- Why it could make money: Companies are desperate for data tools to manage AI and business intelligence. Teradata is the backbone for that \u2014 recession-proof demand that only grows.\n- Score breakdown: Growth stability 99/100 (rock solid earnings predictability), Quality 96/100 (strong fundamentals), institutions buying hard at +35.9% (smart money sees it)\n- How much: $100 gets you 3 shares at $32.99\n- One risk: If enterprise spending freezes in a 2027 recession, software budgets get cut first\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could 2-5x: Tiny $300M company with EPS rocketing +133% \u2014 if oil stabilizes even slightly above current lows, this micro-cap explodes. Iran war risk just faded (pushing oil down), but geopolitical risk can flip fast.\n- Score: 75/100\n- How much: $100 (buy fractional shares at $190/share = 0.5 shares)\n\nONE THING TO WATCH\n\nFed inflation data drops this week \u2014 if it ticks up, expect more \"rate hike\" talk and tech gets crushed harder. If it ticks down even slightly, this whole sector rips higher, especially small-caps like **PNRG** that got oversold today.",
+  "briefing": "# PORTFOLIO BRIEF \u2014 Saturday, Dec 12, 2026\n\n**WHAT'S HAPPENING TODAY**\n\nThe market got hammered down 3% today because the Fed is signaling more rate hikes in 2027 to fight inflation \u2014 when interest rates rise, growth stocks get punished because future earnings are worth less today. Your tech-heavy portfolio is bleeding, but this dip is exactly what growth investors dream about: quality companies on sale.\n\n**BEST BUY TODAY ($100 budget)**\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: EPS crushing it up 133% YoY; oil prices are down today but this tiny company has real earnings power and institutions are quietly loading up (+26% buying). Energy sector got hit hardest today = your entry.\n- Score breakdown: Quality 96/100 (rock-solid fundamentals), institutions voting with their wallets (+26.2%), analyst score rising (they see something)\n- How much: **$100 (buy ~0.5 shares at $190)**\n- One risk: Micro-cap ($300M market cap) = more volatile; oil geopolitics can flip fast\n\n**HIDDEN GEM PICK (2-5x upside)**\n\n**AMN** \u2014 AMN Healthcare Services (staffing for hospitals & medical facilities)\n- Why it could 2-5x: EPS +95%, smallest company on quality list (1.2B market cap), institutions buying 25%, healthcare staffing shortage is structural (not cyclical). Flying under the radar while everyone watches AI stocks.\n- Score: 69/100\n- How much: **Wait \u2014 save ammo this week**\n\n**ONE THING TO WATCH**\n\nFederal Reserve's December meeting signals 2-3 more rate hikes in 2027 \u2014 this will keep pressure on growth/tech stocks through year-end. Oil geopolitics (Iran risk premium fading) could stabilize energy, making **PNRG** timing ideal.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75174.58,
@@ -939,13 +939,13 @@
       {
         "label": "10-yr Treasury",
         "value": "4.88%",
-        "change": "-0.05",
+        "change": "-0.046",
         "direction": "down"
       },
       {
         "label": "WTI Crude",
-        "value": "$77.01",
-        "change": "-4.96",
+        "value": "$77.20",
+        "change": "-4.71",
         "direction": "down"
       },
       {
@@ -958,12 +958,12 @@
     "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
   },
   "track_record": {
-    "calls_made": 375,
-    "evaluated": 360,
+    "calls_made": 378,
+    "evaluated": 363,
     "worked": 0,
     "hit_rate": 0.0,
     "avg_return": 0.0,
-    "note": "Mixed: 0/360 calls green. Worth a hard look at what the high scores have in common before leaning on them."
+    "note": "Mixed: 0/363 calls green. Worth a hard look at what the high scores have in common before leaning on them."
   },
   "external_accounts": {
     "total": 64000.0
