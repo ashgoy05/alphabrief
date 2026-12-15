@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T03:46:24-06:00",
+  "generated_at": "2026-12-15T04:26:47-06:00",
   "market_status": "pre-open",
-  "briefing": "# PORTFOLIO BRIEF \u2014 TUESDAY, DECEMBER 15, 2026\n\n**WHAT'S HAPPENING TODAY**\n\nTech stocks are getting hammered today because the US blocked Nvidia from shipping AI chips to China, plus people are worried AI might not be worth the hype \u2014 the S&P 500 dropped 1.15%. Your portfolio is heavy in semiconductors and tech, so you're feeling this pain, but Oracle's monster earnings (80% cloud growth) show the AI money train isn't stopping.\n\n**BEST BUY TODAY ($100 budget)**\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% year-over-year while energy stocks are flying under the radar. Oil prices stable, institutions are loading up, and analysts keep raising price targets.\n- Score breakdown: Highest quality score (96/100), massive EPS growth, institutions buying hard (+26.2%)\n- How much: $100 (buys ~0.53 shares at $190.21)\n- One risk: Small company ($300M market cap) means less liquidity \u2014 harder to sell fast if needed. Energy sector could face regulation headwinds.\n\n**HIDDEN GEM PICK (high risk, could 2-5x)**\n\n**WTI** \u2014 W&T Offshore Inc (oil & gas production)\n- Why it could 2-5x: Up 120% already in 52 weeks, tiny market cap ($600M), EPS crushed expectations (+90%), but still trading cheap. If oil stays strong, this could rip.\n- Score: 66/100\n- How much: $50 max (micro-cap volatility is real)\n\n**ONE THING TO WATCH**\n\nWatch how long the China/Nvidia export ban holds \u2014 if the US softens it, semis will bounce hard and your **LRCX**, **MU**, and **ASML** dip-buy positions could pop. If it hardens into a real trade war, tech stays painful this week.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nMarkets are selling off across the board (S&P down 1.15%, Nasdaq down 1.2%) because big money is nervous about AI stocks and chip makers after Nvidia's China shipping freeze. This is actually good for you \u2014 dips like this create buying opportunities for patient risk-takers.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas energy company)\n- Why it could make money: Earnings up 133% year-over-year while oil prices stay strong. This isn't a slow grower \u2014 it's compounding fast and institutions are loading up (+26.2% buying).\n- Score breakdown: Quality is elite (96/100), analysts keep raising their price targets, and institutions don't pile in unless they smell real money coming.\n- How much: $100 gets you ~0.5 shares; could add to position over time\n- One risk: Energy is cyclical \u2014 if oil prices crash, this stock crashes with it. Also tiny market cap ($300M) means it swings harder than big stocks.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (independent oil producer)\n- Why it could 2-5x: Up 120% already in 52 weeks and EPS jumped 90%. Energy stocks are out of favor right now (sector got hammered today), which means less competition for smart money. When energy cycles back in, micro-caps like this can rip.\n- Score: 66/100\n- How much: $25-30 for a small speculative position\n\nONE THING TO WATCH\n\nNvidia's China chip ban could cascade \u2014 if other chipmakers get restrictions too, the whole semiconductor sector stays under pressure this week. Watch for any government announcements about export controls; that could trigger another 2-3% selloff or spark a rotation into energy/healthcare stocks like your holdings.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 74942.44,
@@ -944,15 +944,15 @@
       },
       {
         "label": "WTI Crude",
-        "value": "$77.80",
-        "change": "+0.36",
-        "direction": "up"
+        "value": "$77.55",
+        "change": "-4.49%",
+        "direction": "down"
       },
       {
         "label": "VIX",
-        "value": "23.58",
-        "change": "-4.19",
-        "direction": "down"
+        "value": "23.51",
+        "change": "+0.26",
+        "direction": "up"
       }
     ],
     "note": "Rates or oil ticking up \u2014 a small headwind for the long-duration growth names. Nothing alarming, just less of a tailwind than yesterday."
