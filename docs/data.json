@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T23:43:18-06:00",
+  "generated_at": "2026-12-16T00:14:22-06:00",
   "market_status": "pre-open",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nMarket got crushed today (S&P down 1.3%, Nasdaq down 0.87%) because inflation numbers came in hot and people are worried the Fed might hike rates again \u2014 bad news for growth stocks. Your portfolio is heavy in tech and semiconductors, so today stung, but this dip is classic buy-the-panic territory for a risk taker like you.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: EPS exploding +133% while institutions are quietly loading up (+26.2%). Energy is rallying on inflation fears, and this tiny $300M company has massive upside if oil stays strong.\n- Score breakdown: Quality is elite (96/100), analysts upgrading it, and big money is buying \u2014 classic hidden strength signal.\n- How much: $100 (buys ~0.5 shares at $190)\n- One risk: Tiny company = volatile; oil price crash could wreck it fast.\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (offshore oil production)\n- Why it could 2-5x: Up 120% in 52 weeks already, but still only a $600M company. EPS crushing it (+90%), energy sector tailwinds from inflation, and it's small enough to move hard on good news.\n- Score: 66/100\n- How much: Skip this week \u2014 wait for a bigger dip. This one's already run.\n\nONE THING TO WATCH\n\nFed speakers hit the schedule this week, and if they sound hawkish about rates, tech gets hammered harder. Meanwhile, watch oil prices \u2014 if they hold above $70, energy plays like **PNRG** and **WTI** could rip.",
+  "briefing": "WHAT'S HAPPENING TODAY\nGlobal markets are tanking today \u2014 the Dow wiped out all 2026 gains and Asia's bleeding red \u2014 which means quality stocks and beaten-down tech are on sale. Your portfolio's heavy in winners (AMD up 114%, LLY up 24%), so this dip is actually a buying opportunity for you.\n\nBEST BUY TODAY ($100 budget)\n**PNRG** \u2014 PrimeEnergy Resources (small oil & gas company finding and producing energy)\n- Why it could make money: EPS (earnings per share) jumped 133% \u2014 the company's making WAY more profit. Institutions (big money managers) are loading up 26.2%, which means smart money sees something. When insiders buy, it usually goes up.\n- Score breakdown: Quality 96/100 (super solid company), institutions buying heavily, analysts getting more bullish\n- How much: $100 (buys ~0.5 shares at $190)\n- One risk: Energy sector got crushed today; oil recovery could stall if economy weakens more\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n**WTI** \u2014 W&T Offshore (small oil producer, drilling in the Gulf of Mexico)\n- Why it could 2-5x: Up 120% in 52 weeks already, EPS +90%, and it's only a $600M company \u2014 tiny float means big moves. If energy rebounds even slightly, this flies.\n- Score: 66/100\n- How much: $50 (buys ~12 shares at $4.07)\n\nONE THING TO WATCH\nFed tightening concerns are crushing commodities (gold, oil) today \u2014 if the Fed signals rate cuts next week, energy and materials could rip hard and both your picks could spike. Watch Powell's next statement closely.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 74863.81,
@@ -923,31 +923,31 @@
       {
         "label": "10-yr Treasury",
         "value": "4.84%",
-        "change": "-0.01",
+        "change": "-0.02",
         "direction": "down"
       },
       {
         "label": "WTI Crude",
-        "value": "$76.21",
-        "change": "+0.87",
-        "direction": "up"
+        "value": "$75.80",
+        "change": "-1.68",
+        "direction": "down"
       },
       {
         "label": "VIX",
-        "value": "25.40",
-        "change": "+3.21",
+        "value": "25.4",
+        "change": "+0.80",
         "direction": "up"
       }
     ],
-    "note": "Rates or oil ticking up \u2014 a small headwind for the long-duration growth names. Nothing alarming, just less of a tailwind than yesterday."
+    "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
   },
   "track_record": {
-    "calls_made": 381,
-    "evaluated": 372,
+    "calls_made": 384,
+    "evaluated": 375,
     "worked": 0,
     "hit_rate": 0.0,
     "avg_return": 0.0,
-    "note": "Mixed: 0/372 calls green. Worth a hard look at what the high scores have in common before leaning on them."
+    "note": "Mixed: 0/375 calls green. Worth a hard look at what the high scores have in common before leaning on them."
   },
   "external_accounts": {
     "total": 64000.0
