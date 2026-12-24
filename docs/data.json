@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T12:28:37-06:00",
+  "generated_at": "2026-12-24T13:20:15-06:00",
   "market_status": "open",
-  "briefing": "# YOUR PLAY FOR TODAY\n\n**WHAT'S HAPPENING TODAY**\nU.S. stocks are rallying because the U.S.-China trade truce just got extended \u2014 good news for tech companies that were worried about supply chain chaos. This is perfect timing for AI and semiconductor stocks, which is exactly where your portfolio is already winning big.\n\n**BEST BUY TODAY ($100 budget)**\n**PNRG** \u2014 PrimeEnergy Resources (energy company making serious cash)\n- Why it could make money: Earnings up 133% year-over-year. That's not growth \u2014 that's a money printer. Institutions are loading up (+26.2%), which means smart money sees something.\n- Score breakdown: Quality is elite (96/100), analysts keep raising their ratings, and big players are buying. This is a confirmed moneymaker, not hype.\n- How much: $100 gets you just over half a share, but every dollar counts on a hidden gem.\n- One risk: Tiny market cap ($300M) means it can swing hard if sentiment shifts. Energy stocks live and die on commodity prices.\n\n**HIDDEN GEM PICK (high risk, could 2-5x)**\n**WTI** \u2014 W&T Offshore Inc (oil & gas exploration)\n- Why it could 2-5x: Up 120% already in 52 weeks and earnings up 90%. If energy stays hot through 2027, this micro-cap explodes. Currently $4.07 \u2014 room to run.\n- Score: 66/100\n- How much: Skip for now given PNRG already gives you that energy exposure.\n\n**ONE THING TO WATCH**\nThe U.S.-China trade truce could collapse if politics shift in January 2027 when new administrations settle in. If it breaks, **NVIDIA**, **ASML**, and semiconductor stocks tank fast \u2014 watch your biggest winners closely.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nUS stocks rallied on Christmas Eve as the US-China trade truce got extended another 6 months and AI chips (especially Nvidia) recovered hard \u2014 good vibes for your tech-heavy portfolio. Your holdings like **AMD**, **KLAC**, and **PLTR** should benefit from this AI and chip momentum continuing into 2027.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: EPS (earnings per share) jumped 133% \u2014 that's insane growth. Energy stocks are on fire right now with the trade deal boosting economic confidence, and oil demand should stay strong.\n- Score breakdown: Quality 96/100 (rock-solid fundamentals), institutions buying hard (+26.2%), analyst scores rising fast\n- How much: Buy $100 worth (~0.5 shares at $190)\n- One risk: Oil is volatile \u2014 if prices crash or the trade deal falls apart, this tanks fast\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (small independent oil producer)\n- Why it could 2-5x: Already up 120% in 52 weeks, micro-cap ($0.6B), EPS +90%, riding energy rally. Tiny float means big moves possible \u2014 but very risky.\n- Score: 66/100\n- How much: Skip for now (save ammo for bigger moves)\n\nONE THING TO WATCH\n\nAnthropic just hit $2 trillion market cap on AI breakthroughs \u2014 watch if this AI rally sustains into next week or if profit-taking hits hard. Your **PLTR** and **AMD** exposure means you're already betting on this wave, so this confirms you're in the right sector.",
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75776.64,
@@ -947,19 +947,19 @@
       {
         "label": "10-yr Treasury",
         "value": "5.03%",
-        "change": "+0.01",
-        "direction": "up"
+        "change": "+0.00",
+        "direction": "flat"
       },
       {
         "label": "WTI Crude",
-        "value": "$80.95",
-        "change": "-1.56",
+        "value": "$80.60",
+        "change": "-0.73",
         "direction": "down"
       },
       {
         "label": "VIX",
-        "value": "15.04",
-        "change": "-0.64",
+        "value": "15.68",
+        "change": "-1.52",
         "direction": "down"
       }
     ],
