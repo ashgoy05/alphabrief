@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T13:20:15-06:00",
+  "generated_at": "2026-12-25T12:30:09-06:00",
   "market_status": "open",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nUS stocks rallied on Christmas Eve as the US-China trade truce got extended another 6 months and AI chips (especially Nvidia) recovered hard \u2014 good vibes for your tech-heavy portfolio. Your holdings like **AMD**, **KLAC**, and **PLTR** should benefit from this AI and chip momentum continuing into 2027.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: EPS (earnings per share) jumped 133% \u2014 that's insane growth. Energy stocks are on fire right now with the trade deal boosting economic confidence, and oil demand should stay strong.\n- Score breakdown: Quality 96/100 (rock-solid fundamentals), institutions buying hard (+26.2%), analyst scores rising fast\n- How much: Buy $100 worth (~0.5 shares at $190)\n- One risk: Oil is volatile \u2014 if prices crash or the trade deal falls apart, this tanks fast\n\nHIDDEN GEM PICK (high risk, could 2-5x)\n\n**WTI** \u2014 W&T Offshore Inc (small independent oil producer)\n- Why it could 2-5x: Already up 120% in 52 weeks, micro-cap ($0.6B), EPS +90%, riding energy rally. Tiny float means big moves possible \u2014 but very risky.\n- Score: 66/100\n- How much: Skip for now (save ammo for bigger moves)\n\nONE THING TO WATCH\n\nAnthropic just hit $2 trillion market cap on AI breakthroughs \u2014 watch if this AI rally sustains into next week or if profit-taking hits hard. Your **PLTR** and **AMD** exposure means you're already betting on this wave, so this confirms you're in the right sector.",
+  "briefing": "WHAT'S HAPPENING TODAY\n\nMarkets closed for Christmas, but yesterday's shortened session showed strength across the board \u2014 good sign heading into year-end. The chip sector got hammered by new US export controls, which hurts some of your holdings but creates buying opportunities in beaten-down semiconductors.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% year-over-year while oil demand stays strong; tiny $300M company with massive upside if energy stays hot.\n- Score breakdown: 96/100 quality (rock-solid fundamentals), institutions piling in (+26.2%), analyst ratings climbing fast.\n- How much: $100 (buys you 0.52 shares at $190.21)\n- One risk: Energy stocks swing wild with oil prices; if crude crashes, so does **PNRG**.\n\nHIDDEN GEM PICK\n\n**WTI** \u2014 W&T Offshore Inc (oil & gas production)\n- Why it could 2-5x: Up 120% already but still micro-cap at $600M; EPS crushing it (+90%); oil majors aren't buying small producers anymore, so consolidation could spark a takeover premium.\n- Score: 66/100\n- How much: $50-75 (high risk, high reward play)\n\nONE THING TO WATCH\n\n**Anthropic joining Nasdaq-100** signals serious institutional money flowing into AI infrastructure \u2014 but watch semiconductor export controls tighten further. If the US clamps down more, your **LRCX**, **MU**, and **KLAC** dips could get deeper before they bounce.",
   "portfolio": {
     "goal": 1000000.0,
-    "total_value": 75776.64,
-    "trading_value": 11776.64,
+    "total_value": 75781.64,
+    "trading_value": 11781.64,
     "external_total": 64000.0,
     "cash": 0,
-    "invested": 11776.64,
+    "invested": 11781.64,
     "cost_basis": 13188.83,
-    "total_gain": -1412.19,
-    "total_gain_pct": -10.71,
+    "total_gain": -1407.18,
+    "total_gain_pct": -10.67,
     "day_change": 0.0,
     "day_change_pct": 0.0,
     "concentration_warnings": []
@@ -406,10 +406,10 @@
       "name": "FSPTX",
       "shares": 1.978,
       "entry": 43.09,
-      "price": 45.3,
-      "value": 89.6,
+      "price": 45.52,
+      "value": 90.04,
       "change_pct": 0,
-      "gain_pct": 5.13,
+      "gain_pct": 5.64,
       "sector": null,
       "flag": null
     },
@@ -514,10 +514,10 @@
       "name": "FZROX",
       "shares": 3.445,
       "entry": 23.46,
-      "price": 25.52,
-      "value": 87.92,
+      "price": 25.7,
+      "value": 88.54,
       "change_pct": 0,
-      "gain_pct": 8.78,
+      "gain_pct": 9.55,
       "sector": null,
       "flag": null
     },
@@ -622,10 +622,10 @@
       "name": "FXAIX",
       "shares": 1.268,
       "entry": 255.87,
-      "price": 256.17,
-      "value": 324.82,
+      "price": 258.01,
+      "value": 327.16,
       "change_pct": 0,
-      "gain_pct": 0.12,
+      "gain_pct": 0.84,
       "sector": null,
       "flag": null
     },
@@ -670,10 +670,10 @@
       "name": "FBMPX",
       "shares": 0.645,
       "entry": 139.89,
-      "price": 134.16,
-      "value": 86.53,
+      "price": 135.71,
+      "value": 87.53,
       "change_pct": 0,
-      "gain_pct": -4.1,
+      "gain_pct": -2.99,
       "sector": null,
       "flag": null
     },
@@ -706,10 +706,10 @@
       "name": "FSUTX",
       "shares": 0.597,
       "entry": 139.55,
-      "price": 126.83,
-      "value": 75.72,
+      "price": 127.86,
+      "value": 76.33,
       "change_pct": 0,
-      "gain_pct": -9.12,
+      "gain_pct": -8.38,
       "sector": null,
       "flag": "dip-buy"
     },
@@ -947,8 +947,8 @@
       {
         "label": "10-yr Treasury",
         "value": "5.03%",
-        "change": "+0.00",
-        "direction": "flat"
+        "change": "+0.05",
+        "direction": "up"
       },
       {
         "label": "WTI Crude",
@@ -958,15 +958,15 @@
       },
       {
         "label": "VIX",
-        "value": "15.68",
-        "change": "-1.52",
+        "value": "14.83",
+        "change": "-0.86",
         "direction": "down"
       }
     ],
     "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
   },
   "track_record": {
-    "calls_made": 402,
+    "calls_made": 405,
     "evaluated": 390,
     "worked": 0,
     "hit_rate": 0.0,
