@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T12:30:09-06:00",
+  "generated_at": "2026-12-25T13:07:54-06:00",
   "market_status": "open",
-  "briefing": "WHAT'S HAPPENING TODAY\n\nMarkets closed for Christmas, but yesterday's shortened session showed strength across the board \u2014 good sign heading into year-end. The chip sector got hammered by new US export controls, which hurts some of your holdings but creates buying opportunities in beaten-down semiconductors.\n\nBEST BUY TODAY ($100 budget)\n\n**PNRG** \u2014 PrimeEnergy Resources (oil & gas exploration and production)\n- Why it could make money: Earnings up 133% year-over-year while oil demand stays strong; tiny $300M company with massive upside if energy stays hot.\n- Score breakdown: 96/100 quality (rock-solid fundamentals), institutions piling in (+26.2%), analyst ratings climbing fast.\n- How much: $100 (buys you 0.52 shares at $190.21)\n- One risk: Energy stocks swing wild with oil prices; if crude crashes, so does **PNRG**.\n\nHIDDEN GEM PICK\n\n**WTI** \u2014 W&T Offshore Inc (oil & gas production)\n- Why it could 2-5x: Up 120% already but still micro-cap at $600M; EPS crushing it (+90%); oil majors aren't buying small producers anymore, so consolidation could spark a takeover premium.\n- Score: 66/100\n- How much: $50-75 (high risk, high reward play)\n\nONE THING TO WATCH\n\n**Anthropic joining Nasdaq-100** signals serious institutional money flowing into AI infrastructure \u2014 but watch semiconductor export controls tighten further. If the US clamps down more, your **LRCX**, **MU**, and **KLAC** dips could get deeper before they bounce.",
+  "briefing": null,
   "portfolio": {
     "goal": 1000000.0,
     "total_value": 75781.64,
@@ -942,29 +942,7 @@
     }
   ],
   "earnings": [],
-  "macro": {
-    "items": [
-      {
-        "label": "10-yr Treasury",
-        "value": "5.03%",
-        "change": "+0.05",
-        "direction": "up"
-      },
-      {
-        "label": "WTI Crude",
-        "value": "$80.60",
-        "change": "-0.73",
-        "direction": "down"
-      },
-      {
-        "label": "VIX",
-        "value": "14.83",
-        "change": "-0.86",
-        "direction": "down"
-      }
-    ],
-    "note": "Yields and oil easing \u2014 the friendly backdrop for growth and tech. Lower rates make future earnings worth more today, which is what your watchlist leans on."
-  },
+  "macro": null,
   "track_record": {
     "calls_made": 405,
     "evaluated": 390,
